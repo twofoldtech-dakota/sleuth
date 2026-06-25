@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sitecore-xp": {
+      "command": "npx",
+      "args": ["-y", "@org/sitecore-xp-mcp"],
+      "env": {
+        "SITECORE_HOST": "https://cm.mccormick.local"
+      }
+    }
+  }
+}

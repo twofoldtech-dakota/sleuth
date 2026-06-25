@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "sleuth",
+  "version": "0.1.0",
+  "description": "Discovery & archaeology for Claude Code systems. Runs a two-stage recon pipeline (deterministic harvest + frontier synthesis) over a .claude tree and produces a ranked, evidence-linked System Dossier of what is load-bearing, dangerous, dead, and worth preserving. Read-only on the target.",
+  "keywords": ["discovery", "archaeology", "audit", "recon", "claude-code", "agents", "harness", "dossier"],
+  "author": { "name": "Dakota" },
+  "license": "MIT",
+  "repository": "https://github.com/twofoldtech-dakota/sleuth"
+}

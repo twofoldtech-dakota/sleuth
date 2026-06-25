@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "twofold-tools",
+  "owner": {
+    "name": "twofoldtech-dakota"
+  },
+  "metadata": {
+    "description": "Agentic tooling for engineering leaders — recon, harness engineering, and software-factory primitives for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "sleuth",
+      "source": "./plugins/sleuth",
+      "description": "Discovery & archaeology for Claude Code systems: a ranked, evidence-linked System Dossier of what is load-bearing, dangerous, dead, and worth preserving. Read-only.",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["discovery", "archaeology", "audit", "recon", "agents"]
+    }
+  ]
+}
