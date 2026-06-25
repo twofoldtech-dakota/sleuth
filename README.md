@@ -1,4 +1,4 @@
-# twofold-tools — Claude Code plugin marketplace
+# scan — Claude Code plugin marketplace
 
 A marketplace repo containing the **sleuth** plugin: discovery & archaeology for
 Claude Code systems. Install it once and run `/sleuth:sleuth` in any project.
@@ -6,7 +6,7 @@ Claude Code systems. Install it once and run `/sleuth:sleuth` in any project.
 ## Publishing
 
 This repo is configured for **`twofoldtech-dakota/sleuth`**: marketplace `name`
-is `twofold-tools` (what users type after `@`), `owner.name` is
+is `scan` (what users type after `@`), `owner.name` is
 `twofoldtech-dakota`, and the plugin `repository` is
 `https://github.com/twofoldtech-dakota/sleuth` (a **string URL** — an object
 form fails validation). The only step left is to push the repo to GitHub under
@@ -22,7 +22,7 @@ After the repo is on GitHub:
 
 ```
 /plugin marketplace add twofoldtech-dakota/sleuth
-/plugin install sleuth@twofold-tools
+/plugin install sleuth@scan
 ```
 
 Then, in any project:

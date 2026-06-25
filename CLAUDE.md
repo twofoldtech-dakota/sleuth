@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A **Claude Code plugin marketplace** (`twofold-tools`) whose one published plugin is **sleuth**: discovery & archaeology for Claude Code systems. Sleuth points at an unfamiliar `.claude` tree and produces a ranked, evidence-linked *System Dossier* of what is load-bearing, dangerous, dead, and worth preserving — read-only on whatever it studies.
+A **Claude Code plugin marketplace** (`scan`) whose one published plugin is **sleuth**: discovery & archaeology for Claude Code systems. Sleuth points at an unfamiliar `.claude` tree and produces a ranked, evidence-linked *System Dossier* of what is load-bearing, dangerous, dead, and worth preserving — read-only on whatever it studies.
 
 The repo has no app, build step, package manager, or third-party dependencies. It is markdown prompt files, JSON manifests, and stdlib-only Python.
 
@@ -62,4 +62,4 @@ When a real run misses something or fires a false positive, **encode it as a new
 
 ## Publishing config
 
-The repo is wired for the GitHub repo **`twofoldtech-dakota/sleuth`**: marketplace `name` `twofold-tools` + `owner.name` `twofoldtech-dakota` in `.claude-plugin/marketplace.json`, and `repository` `https://github.com/twofoldtech-dakota/sleuth` (must stay a **string** URL — an object form fails plugin-schema validation) + `author` in `plugins/sleuth/.claude-plugin/plugin.json`. Install resolves via `/plugin marketplace add twofoldtech-dakota/sleuth` then `/plugin install sleuth@twofold-tools`. If you fork into a different repo, re-set all three.
+The repo is wired for the GitHub repo **`twofoldtech-dakota/sleuth`**: marketplace `name` `scan` + `owner.name` `twofoldtech-dakota` in `.claude-plugin/marketplace.json`, and `repository` `https://github.com/twofoldtech-dakota/sleuth` (must stay a **string** URL — an object form fails plugin-schema validation) + `author` in `plugins/sleuth/.claude-plugin/plugin.json`. Install resolves via `/plugin marketplace add twofoldtech-dakota/sleuth` then `/plugin install sleuth@scan` (the marketplace `name` is what follows `@`, not the repo name). If you fork into a different repo, re-set all three.
